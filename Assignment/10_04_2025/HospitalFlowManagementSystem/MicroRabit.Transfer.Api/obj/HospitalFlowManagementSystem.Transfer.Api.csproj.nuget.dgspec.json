@@ -1,0 +1,865 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj",
+        "projectName": "HospitalFlowManagementSystem.ReceptionService.Application",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj",
+        "projectName": "HospitalFlowManagementSystem.ReceptionService.Data",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj",
+        "projectName": "HospitalFlowManagementSystem.ReceptionService.Domain",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj",
+        "projectName": "HospitalFlowManagementSystem.Domain.Core",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj",
+        "projectName": "HospitalFlowManagementSystem.Infra.Bus",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[5.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj",
+        "projectName": "HospitalFlowManagementSystem.Infra.IoC",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj",
+        "projectName": "HospitalFlowManagementSystem.MVC",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj",
+        "projectName": "HospitalFlowManagementSystem.Transfer.Api",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.1, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj",
+        "projectName": "HospitalFlowManagementSystem.Transfer.Application",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj",
+        "projectName": "HospitalFlowManagementSystem.Transfer.Data",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj",
+        "projectName": "HospitalFlowManagementSystem.Transfer.Domain",
+        "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj",
+        "packagesPath": "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tharindu.dilhara\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.telerik.com/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj"
+              },
+              "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj": {
+                "projectPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\bin\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.deps.json
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\bin\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\bin\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\bin\Debug\net8.0\HospitalFlowManagementSystem.Domain.Core.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\bin\Debug\net8.0\HospitalFlowManagementSystem.Domain.Core.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.csproj.AssemblyReference.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.AssemblyInfoInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.AssemblyInfo.cs
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\Hospital.5BB95904.Up2Date
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\refint\HospitalFlowManagementSystem.Banking.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Domain.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Domain\obj\Debug\net8.0\ref\HospitalFlowManagementSystem.Banking.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Transfer.Application.deps.json
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Transfer.Application.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Transfer.Application.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Domain.Core.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Transfer.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Domain.Core.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\bin\Debug\net8.0\MicroRabbit.Transfer.Domain.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.csproj.AssemblyReference.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.AssemblyInfoInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.AssemblyInfo.cs
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.csproj.CoreCompileInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRab.F898BB92.Up2Date
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\refint\MicroRabbit.Transfer.Application.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\MicroRabbit.Transfer.Application.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Application\obj\Debug\net8.0\ref\MicroRabbit.Transfer.Application.dll

@@ -1,0 +1,425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27FD4843-CA8D-4680-9716-FE2E3AAD1559}|MicroRabbit.Transfer.Data\\MicroRabbit.Transfer.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.data\\repository\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27FD4843-CA8D-4680-9716-FE2E3AAD1559}|MicroRabbit.Transfer.Data\\MicroRabbit.Transfer.Data.csproj|solutionrelative:microrabbit.transfer.data\\repository\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0E8D2B-E39F-43E1-9734-D20761B73121}|MicroRabbit.Transfer.Domain\\MicroRabbit.Transfer.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.domain\\eventhandlers\\transfereventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0E8D2B-E39F-43E1-9734-D20761B73121}|MicroRabbit.Transfer.Domain\\MicroRabbit.Transfer.Domain.csproj|solutionrelative:microrabbit.transfer.domain\\eventhandlers\\transfereventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.domain\\commandhandlers\\transfercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|solutionrelative:microrabbit.banking.domain\\commandhandlers\\transfercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D49C99F-BA7C-4278-9C1D-CC1B365D0DBC}|MicroRabbit.Banking.Application\\MicroRabbit.Banking.Application.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D49C99F-BA7C-4278-9C1D-CC1B365D0DBC}|MicroRabbit.Banking.Application\\MicroRabbit.Banking.Application.csproj|solutionrelative:microrabbit.banking.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEA7A50-ED05-4216-8AC7-2EA4F62582FA}|MicroRabbit.Banking.Api\\MicroRabbit.Banking.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.api\\controllers\\bankingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEA7A50-ED05-4216-8AC7-2EA4F62582FA}|MicroRabbit.Banking.Api\\MicroRabbit.Banking.Api.csproj|solutionrelative:microrabbit.banking.api\\controllers\\bankingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FD4843-CA8D-4680-9716-FE2E3AAD1559}|MicroRabbit.Transfer.Data\\MicroRabbit.Transfer.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.data\\context\\transferdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27FD4843-CA8D-4680-9716-FE2E3AAD1559}|MicroRabbit.Transfer.Data\\MicroRabbit.Transfer.Data.csproj|solutionrelative:microrabbit.transfer.data\\context\\transferdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{655AAB06-37E3-4CE7-B193-5B4D1A9F1370}|MicroRabbit.Transfer.Application\\MicroRabbit.Transfer.Application.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{655AAB06-37E3-4CE7-B193-5B4D1A9F1370}|MicroRabbit.Transfer.Application\\MicroRabbit.Transfer.Application.csproj|solutionrelative:microrabbit.transfer.application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.api\\controllers\\transfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|solutionrelative:microrabbit.transfer.api\\controllers\\transfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.api\\microrabbit.transfer.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|solutionrelative:microrabbit.transfer.api\\microrabbit.transfer.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.domain\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|solutionrelative:microrabbit.banking.domain\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.domain\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|solutionrelative:microrabbit.banking.domain\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.domain\\events\\transfercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9FDABB9-3EE1-4C4C-B6E7-10F99BC56907}|MicroRabbit.Banking.Domain\\MicroRabbit.Banking.Domain.csproj|solutionrelative:microrabbit.banking.domain\\events\\transfercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71F366-C13D-4F05-BD79-772EDAD2D922}|MicroRabbit.MVC\\MicroRabbit.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71F366-C13D-4F05-BD79-772EDAD2D922}|MicroRabbit.MVC\\MicroRabbit.MVC.csproj|solutionrelative:microrabbit.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8D30362-B4B4-44F9-8BE9-4A2AA7564002}|MicroRabbit.Banking.Data\\MicroRabbit.Banking.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.banking.data\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8D30362-B4B4-44F9-8BE9-4A2AA7564002}|MicroRabbit.Banking.Data\\MicroRabbit.Banking.Data.csproj|solutionrelative:microrabbit.banking.data\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.domain.core\\events\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|solutionrelative:microrabbit.domain.core\\events\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.domain.core\\events\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|solutionrelative:microrabbit.domain.core\\events\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.domain.core\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|solutionrelative:microrabbit.domain.core\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.domain.core\\bus\\ieventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|solutionrelative:microrabbit.domain.core\\bus\\ieventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.domain.core\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D61B4-4FCC-4FB4-8033-D210C4CA213F}|MicroRabbit.Domain.Core\\MicroRabbit.Domain.Core.csproj|solutionrelative:microrabbit.domain.core\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.transfer.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F69D6B7-B367-46AE-8CDC-0DA9FB0A0ABB}|MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj|solutionrelative:microrabbit.transfer.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2EC2AD-EF12-4410-B975-637D82A92146}|MicroRabbit.Infra.Bus\\MicroRabbit.Infra.Bus.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.infra.bus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2EC2AD-EF12-4410-B975-637D82A92146}|MicroRabbit.Infra.Bus\\MicroRabbit.Infra.Bus.csproj|solutionrelative:microrabbit.infra.bus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C19CCC-05DC-4194-A75B-A1B73E51324E}|MicroRabbit.Infra.IoC\\MicroRabbit.Infra.IoC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\microrabit\\microraqbbit\\microrabbit.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60C19CCC-05DC-4194-A75B-A1B73E51324E}|MicroRabbit.Infra.IoC\\MicroRabbit.Infra.IoC.csproj|solutionrelative:microrabbit.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 93,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Application\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Application\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Application\\Services\\AccountService.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Application\\Services\\AccountService.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAjwB0AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:47:36.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransferCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:07:37.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransferEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAcwBUAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:52:16.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TransferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAjwBoAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:45:19.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BankingController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Api\\Controllers\\BankingController.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Api\\Controllers\\BankingController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Api\\Controllers\\BankingController.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Api\\Controllers\\BankingController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAywBoAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:48:40.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransferDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:50:49.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransferController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\Controllers\\TransferController.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Api\\Controllers\\TransferController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\Controllers\\TransferController.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Api\\Controllers\\TransferController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABQAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T14:21:45.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MicroRabbit.Transfer.Api",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj",
+              "RelativeToolTip": "MicroRabbit.Transfer.Api\\MicroRabbit.Transfer.Api.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-10T18:50:02.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Interfaces\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Domain\\Interfaces\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Interfaces\\IAccountRepository.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Domain\\Interfaces\\IAccountRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:49:46.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Domain\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Models\\Account.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Domain\\Models\\Account.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:49:42.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransferService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Application\\Services\\TransferService.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Application\\Services\\TransferService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Application\\Services\\TransferService.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Application\\Services\\TransferService.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAjwBkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:47:49.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TransferCreatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:49:37.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MicroRabbit.MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAgwC4AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:48:10.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Data\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Banking.Data\\Repository\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Banking.Data\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "MicroRabbit.Banking.Data\\Repository\\AccountRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:47:14.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Events\\Message.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Domain.Core\\Events\\Message.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Events\\Message.cs",
+              "RelativeToolTip": "MicroRabbit.Domain.Core\\Events\\Message.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T17:47:04.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Events\\Event.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Domain.Core\\Events\\Event.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Events\\Event.cs",
+              "RelativeToolTip": "MicroRabbit.Domain.Core\\Events\\Event.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T17:46:07.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Command.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Commands\\Command.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Domain.Core\\Commands\\Command.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Commands\\Command.cs",
+              "RelativeToolTip": "MicroRabbit.Domain.Core\\Commands\\Command.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T17:41:54.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Bus\\IEventHandler.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Domain.Core\\Bus\\IEventHandler.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Bus\\IEventHandler.cs",
+              "RelativeToolTip": "MicroRabbit.Domain.Core\\Bus\\IEventHandler.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T17:36:09.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Transfer.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Transfer.Api\\Program.cs",
+              "RelativeToolTip": "MicroRabbit.Transfer.Api\\Program.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwC4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:38:31.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IEventBus.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Bus\\IEventBus.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Domain.Core\\Bus\\IEventBus.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Domain.Core\\Bus\\IEventBus.cs",
+              "RelativeToolTip": "MicroRabbit.Domain.Core\\Bus\\IEventBus.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAABAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:24:55.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RabbitMQBus.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Infra.Bus\\RabbitMQBus.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Infra.Bus\\RabbitMQBus.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Infra.Bus\\RabbitMQBus.cs",
+              "RelativeToolTip": "MicroRabbit.Infra.Bus\\RabbitMQBus.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAowCEAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T09:26:39.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Infra.IoC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "MicroRabbit.Infra.IoC\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\MicroRabit\\MicroRaqbbit\\MicroRabbit.Infra.IoC\\DependencyContainer.cs",
+              "RelativeToolTip": "MicroRabbit.Infra.IoC\\DependencyContainer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:05:55.517Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 120,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{542FE01C-61FD-4354-AA95-C272073E3746}|MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{542FE01C-61FD-4354-AA95-C272073E3746}|MicroRabit.Infra.IoC\\HospitalFlowManagementSystem.Infra.IoC.csproj|solutionrelative:microrabit.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0C2DB3-1FBE-493B-83E7-2046286B30FD}|MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.infra.bus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B0C2DB3-1FBE-493B-83E7-2046286B30FD}|MicroRabit.Infra.Bus\\HospitalFlowManagementSystem.Infra.Bus.csproj|solutionrelative:microrabit.infra.bus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.domain\\eventhandlers\\transfereventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|solutionrelative:microrabit.transfer.domain\\eventhandlers\\transfereventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5506E86-0D7A-428A-A5D2-F961DA768EC9}|MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5506E86-0D7A-428A-A5D2-F961DA768EC9}|MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj|solutionrelative:microrabit.banking.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.domain.core\\events\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|solutionrelative:microrabit.domain.core\\events\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.domain.core\\events\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|solutionrelative:microrabit.domain.core\\events\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.domain\\commandhandlers\\transfercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|solutionrelative:microrabit.banking.domain\\commandhandlers\\transfercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.api\\controllers\\receptionservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|solutionrelative:microrabit.banking.api\\controllers\\receptionservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.api\\controllers\\transfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|solutionrelative:microrabit.transfer.api\\controllers\\transfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.data\\repository\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|solutionrelative:microrabit.transfer.data\\repository\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB65DF00-811B-4E1E-9CF6-ED89DC5ABFA9}|MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB65DF00-811B-4E1E-9CF6-ED89DC5ABFA9}|MicroRabit.Transfer.Application\\HospitalFlowManagementSystem.Transfer.Application.csproj|solutionrelative:microrabit.transfer.application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.domain\\commands\\createtransfercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|solutionrelative:microrabit.banking.domain\\commands\\createtransfercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.domain\\commands\\transfercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|solutionrelative:microrabit.banking.domain\\commands\\transfercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.domain\\events\\transfercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|solutionrelative:microrabit.banking.domain\\events\\transfercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E529997E-8429-46F5-AF4A-04822797131F}|MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.data\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E529997E-8429-46F5-AF4A-04822797131F}|MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj|solutionrelative:microrabit.banking.data\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|solutionrelative:microrabit.banking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\services\\itransferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\services\\itransferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.domain.core\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|solutionrelative:microrabit.domain.core\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.domain.core\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6C70A0-163F-4D49-AC2D-64550EE3BAFC}|MicroRabit.Domain.Core\\HospitalFlowManagementSystem.Domain.Core.csproj|solutionrelative:microrabit.domain.core\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.domain\\models\\patientlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|solutionrelative:microrabit.transfer.domain\\models\\patientlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.domain\\interfaces\\itransferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{747FF19A-0500-48D0-9B90-C3D3DCD29033}|MicroRabit.Transfer.Domain\\HospitalFlowManagementSystem.Transfer.Domain.csproj|solutionrelative:microrabit.transfer.domain\\interfaces\\itransferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|solutionrelative:microrabit.transfer.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|solutionrelative:microrabit.transfer.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|solutionrelative:microrabit.banking.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5506E86-0D7A-428A-A5D2-F961DA768EC9}|MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.application\\models\\accounttransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5506E86-0D7A-428A-A5D2-F961DA768EC9}|MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj|solutionrelative:microrabit.banking.application\\models\\accounttransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EA6CE34-1A92-4B6F-AF82-1984CE203A6D}|MicroRabit.Banking.Domain\\HospitalFlowManagementSystem.ReceptionService.Domain.csproj|solutionrelative:microrabit.banking.domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAC3894-DBCD-4A85-A84D-C8C10997C2F8}|MicroRabit.MVC\\HospitalFlowManagementSystem.MVC.csproj|solutionrelative:microrabit.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E529997E-8429-46F5-AF4A-04822797131F}|MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.data\\context\\receptionservicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E529997E-8429-46F5-AF4A-04822797131F}|MicroRabit.Banking.Data\\HospitalFlowManagementSystem.ReceptionService.Data.csproj|solutionrelative:microrabit.banking.data\\context\\receptionservicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.banking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7A61388-5552-4C31-A97A-8FFFF3AA31F7}|MicroRabit.Banking.Api\\HospitalFlowManagementSystem.ReceptionService.Api.csproj|solutionrelative:microrabit.banking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.data\\context\\transferdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|solutionrelative:microrabit.transfer.data\\context\\transferdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51FD002A-EA85-4337-AB61-7E93C78DA359}|MicroRabit.Transfer.Api\\HospitalFlowManagementSystem.Transfer.Api.csproj|solutionrelative:microrabit.transfer.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|c:\\users\\tharindu.dilhara\\source\\rabbitmq\\assignment\\hospitalflowmanagementsystem\\microrabit.transfer.data\\migrations\\20250318182056_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AD68-FA05-4769-BCDF-37472B927B60}|MicroRabit.Transfer.Data\\HospitalFlowManagementSystem.Transfer.Data.csproj|solutionrelative:microrabit.transfer.data\\migrations\\20250318182056_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 93,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransferService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Services\\TransferService.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Services\\TransferService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Services\\TransferService.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Services\\TransferService.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAApwBQAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T11:11:36.691Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PatientLog.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\Models\\PatientLog.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Domain\\Models\\PatientLog.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\Models\\PatientLog.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Domain\\Models\\PatientLog.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T17:17:20.369Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransferEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Domain\\EventHandlers\\TransferEventHandler.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAuwCUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:48:21.127Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwC8AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T11:09:53.863Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransferCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Domain\\CommandHandlers\\TransferCommandHandler.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAIA9wBgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:50:55.627Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Program.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Api\\Program.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:18:29.077Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Application\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\Services\\AccountService.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Application\\Services\\AccountService.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAACcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T11:44:31.178Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TransferController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Controllers\\TransferController.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Api\\Controllers\\TransferController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Controllers\\TransferController.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Api\\Controllers\\TransferController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAswBYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T11:34:23.752Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ITransferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\Interfaces\\ITransferRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Domain\\Interfaces\\ITransferRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Domain\\Interfaces\\ITransferRepository.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Domain\\Interfaces\\ITransferRepository.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T16:33:29.154Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\appsettings.json",
+              "RelativeToolTip": "MicroRabit.MVC\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-01T14:06:23.429Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Events\\Event.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Domain.Core\\Events\\Event.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Events\\Event.cs",
+              "RelativeToolTip": "MicroRabit.Domain.Core\\Events\\Event.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T17:49:30.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RabbitMQBus.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\RabbitMQBus.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Infra.Bus\\RabbitMQBus.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.Bus\\RabbitMQBus.cs",
+              "RelativeToolTip": "MicroRabit.Infra.Bus\\RabbitMQBus.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAAAJMAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T16:57:18.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Events\\Message.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Domain.Core\\Events\\Message.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Events\\Message.cs",
+              "RelativeToolTip": "MicroRabit.Domain.Core\\Events\\Message.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:33:28.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Infra.IoC\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Infra.IoC\\DependencyContainer.cs",
+              "RelativeToolTip": "MicroRabit.Infra.IoC\\DependencyContainer.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACAAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:32:08.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TransferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Data\\Repository\\TransferRepository.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T13:23:56.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Controllers\\DoctorController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAtwCMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T05:22:34.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReceptionServiceController.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Controllers\\ReceptionServiceController.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Api\\Controllers\\ReceptionServiceController.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Controllers\\ReceptionServiceController.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Api\\Controllers\\ReceptionServiceController.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAApwBoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T11:20:27.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransferService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\Services\\TransferService.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Application\\Services\\TransferService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Application\\Services\\TransferService.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Application\\Services\\TransferService.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAkwB0AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:48:46.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateTransferCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Commands\\CreateTransferCommand.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Domain\\Commands\\CreateTransferCommand.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Commands\\CreateTransferCommand.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Domain\\Commands\\CreateTransferCommand.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAjwAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T17:37:13.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TransferCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Commands\\TransferCommand.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Domain\\Commands\\TransferCommand.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Commands\\TransferCommand.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Domain\\Commands\\TransferCommand.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T17:18:27.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TransferCreatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Domain\\Events\\TransferCreatedEvent.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAewBcAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T10:12:49.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Data\\Repository\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Data\\Repository\\AccountRepository.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAoAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T17:15:26.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ITransferService.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Services\\ITransferService.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Services\\ITransferService.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Services\\ITransferService.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Services\\ITransferService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAUAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T11:57:48.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Command.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Commands\\Command.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Domain.Core\\Commands\\Command.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Commands\\Command.cs",
+              "RelativeToolTip": "MicroRabit.Domain.Core\\Commands\\Command.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:33:11.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IEventBus.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Bus\\IEventBus.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Domain.Core\\Bus\\IEventBus.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Domain.Core\\Bus\\IEventBus.cs",
+              "RelativeToolTip": "MicroRabit.Domain.Core\\Bus\\IEventBus.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAA8AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:32:49.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Extensions\\Extensions.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Api\\Extensions\\Extensions.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Extensions\\Extensions.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Api\\Extensions\\Extensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T03:04:33.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\Program.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Api\\Program.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAgwBEAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:17:46.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Extensions\\Extensions.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Api\\Extensions\\Extensions.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\Extensions\\Extensions.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Api\\Extensions\\Extensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T17:12:47.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountTransfer.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\Models\\AccountTransfer.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Application\\Models\\AccountTransfer.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\Models\\AccountTransfer.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Application\\Models\\AccountTransfer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T16:53:53.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Domain\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Domain\\Models\\Patient.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Domain\\Models\\Patient.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAzwAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:46:56.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Doctor\\Index.cshtml",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Views\\Doctor\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Doctor\\Index.cshtml",
+              "RelativeToolTip": "MicroRabit.MVC\\Views\\Doctor\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T12:51:04.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MicroRabit.MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T12:19:45.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MicroRabit.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABAAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T12:54:02.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T12:49:31.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Program.cs",
+              "RelativeDocumentMoniker": "MicroRabit.MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.MVC\\Program.cs",
+              "RelativeToolTip": "MicroRabit.MVC\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T19:20:37.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReceptionServiceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Context\\ReceptionServiceDbContext.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Data\\Context\\ReceptionServiceDbContext.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Context\\ReceptionServiceDbContext.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Data\\Context\\ReceptionServiceDbContext.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAcwBEAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:06:49.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Api\\appsettings.json",
+              "RelativeToolTip": "MicroRabit.Banking.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-18T18:18:22.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250318182845_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs",
+              "RelativeToolTip": "MicroRabit.Banking.Data\\Migrations\\20250318182845_Initial Migration.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:28:45.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250318182056_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Migrations\\20250318182056_Initial Migration.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Data\\Migrations\\20250318182056_Initial Migration.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Migrations\\20250318182056_Initial Migration.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Data\\Migrations\\20250318182056_Initial Migration.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwAoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T18:20:56.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TransferDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "RelativeToolTip": "MicroRabit.Transfer.Data\\Context\\TransferDbContext.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAmwAwAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:46:03.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MicroRabit.Transfer.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Transfer.Api\\appsettings.json",
+              "RelativeToolTip": "MicroRabit.Transfer.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-18T18:18:14.636Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 120,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

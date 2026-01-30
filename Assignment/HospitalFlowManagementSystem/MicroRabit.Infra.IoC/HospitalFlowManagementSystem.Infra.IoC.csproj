@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MicroRabit.Banking.Application\HospitalFlowManagementSystem.ReceptionService.Application.csproj" />
+    <ProjectReference Include="..\MicroRabit.Banking.Data\HospitalFlowManagementSystem.ReceptionService.Data.csproj" />
+    <ProjectReference Include="..\MicroRabit.Banking.Domain\HospitalFlowManagementSystem.ReceptionService.Domain.csproj" />
+    <ProjectReference Include="..\MicroRabit.Domain.Core\HospitalFlowManagementSystem.Domain.Core.csproj" />
+    <ProjectReference Include="..\MicroRabit.Infra.Bus\HospitalFlowManagementSystem.Infra.Bus.csproj" />
+    <ProjectReference Include="..\MicroRabit.Transfer.Application\HospitalFlowManagementSystem.Transfer.Application.csproj" />
+    <ProjectReference Include="..\MicroRabit.Transfer.Data\HospitalFlowManagementSystem.Transfer.Data.csproj" />
+  </ItemGroup>
+
+</Project>

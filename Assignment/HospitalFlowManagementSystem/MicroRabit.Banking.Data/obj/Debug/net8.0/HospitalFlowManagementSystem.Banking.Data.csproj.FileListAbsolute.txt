@@ -1,0 +1,5 @@
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Data\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Data.csproj.AssemblyReference.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Data\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Data\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Data.AssemblyInfoInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Data\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Data.AssemblyInfo.cs
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Data\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Data.csproj.CoreCompileInputs.cache

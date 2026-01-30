@@ -1,0 +1,15 @@
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\bin\Debug\net8.0\MicroRabbit.Transfer.Domain.deps.json
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\bin\Debug\net8.0\MicroRabbit.Transfer.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\bin\Debug\net8.0\MicroRabbit.Transfer.Domain.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\bin\Debug\net8.0\MicroRabbit.Domain.Core.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\bin\Debug\net8.0\MicroRabbit.Domain.Core.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.csproj.AssemblyReference.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.AssemblyInfoInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.AssemblyInfo.cs
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRab.16784132.Up2Date
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\refint\MicroRabbit.Transfer.Domain.dll
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\MicroRabbit.Transfer.Domain.pdb
+C:\Users\tharindu.dilhara\source\RabbitMQ\MicroRabit\MicroRaqbbit\MicroRabbit.Transfer.Domain\obj\Debug\net8.0\ref\MicroRabbit.Transfer.Domain.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\HospitalFlowManagementSystem.Transfer.Api.props" />
+</Project>

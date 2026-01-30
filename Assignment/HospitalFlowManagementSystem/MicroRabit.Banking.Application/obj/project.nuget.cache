@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "KIMyeOPev+A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tharindu.dilhara\\source\\RabbitMQ\\Assignment\\HospitalFlowManagementSystem\\MicroRabit.Banking.Application\\HospitalFlowManagementSystem.ReceptionService.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\tharindu.dilhara\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

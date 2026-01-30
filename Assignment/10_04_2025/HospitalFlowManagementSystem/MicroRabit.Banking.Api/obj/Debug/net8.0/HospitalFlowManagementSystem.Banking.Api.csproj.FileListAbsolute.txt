@@ -1,0 +1,6 @@
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.csproj.AssemblyReference.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.AssemblyInfoInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.AssemblyInfo.cs
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.csproj.CoreCompileInputs.cache
+C:\Users\tharindu.dilhara\source\RabbitMQ\Assignment\MicroRaqbbit\MicroRabbit.Banking.Api\obj\Debug\net8.0\HospitalFlowManagementSystem.Banking.Api.MvcApplicationPartsAssemblyInfo.cache

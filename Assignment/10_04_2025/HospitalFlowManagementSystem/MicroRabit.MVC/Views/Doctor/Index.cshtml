@@ -1,0 +1,33 @@
+﻿@model MicroRabbit.MVC.Models.PatientListModel
+
+@{
+    ViewData["Title"] = "Doctor Desk";
+}
+
+<h1 class="display-4">Welcome</h1>
+<h3> Doctor Dashboard. </h3>
+<h4>Patient Details</h4>
+
+@foreach(var patient in Model.patients)
+{
+    <table class="table">
+        <tr>
+            <th>Name:</th>
+            <td>@patient.Name</td>
+        </tr>
+        <tr>
+            <th>Age:</th>
+            <td>@patient.Age</td>
+        </tr>
+        <tr>
+            <th>Address:</th>
+            <td>@patient.Address</td>
+        </tr>
+        <tr>
+            <th>Mobile Number:</th>
+            <td>@patient.MobileNumber</td>
+        </tr>
+    </table>
+}
+
+
